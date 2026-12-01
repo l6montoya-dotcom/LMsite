@@ -1,5 +1,5 @@
-**Never fear file contents are here\**
-* maybe fear some file contents\ *
+** Never fear file contents are here \**
+* maybe fear some file contents \ *
 
 # Hey this is my site\
 * enter if you dare *

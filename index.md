@@ -15,9 +15,4 @@
 This is markdown [MD](https://commonmark.org/help/tutorial/)
 ![](https://commonmark.org/help/images/favicon.png)
 
-
-<details>
-  <summary><b>🐈‍⬛</b></summary>
-  <br>
-  <h3>Meow! 🐾</h3>
-</details>
+<button type="button" onclick="this.textContent = 'meow!'">🐈‍⬛ Pet Zoro</button>

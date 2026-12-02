@@ -14,3 +14,8 @@
 
 This is markdown [MD](https://commonmark.org/help/tutorial/)
 ![](https://commonmark.org/help/images/favicon.png)
+
+<details>
+  <summary>🐈‍⬛</summary>
+  <code>&gt; Zoro has root access.</code>
+</details>
